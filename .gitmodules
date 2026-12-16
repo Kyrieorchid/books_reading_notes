@@ -1,3 +1,6 @@
-[submodule "RISC v/qemu"]
-	path = RISC v/qemu
+[submodule "RISC-v/qemu"]
+	path = RISC-v/qemu
 	url = git@github.com:Kyrieorchid/qemu.git
+[submodule "RISC-v/riscv_programming_practice"]
+	path = RISC-v/riscv_programming_practice
+	url = git@github.com:runninglinuxkernel/riscv_programming_practice.git
